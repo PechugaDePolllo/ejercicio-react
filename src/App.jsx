@@ -1,7 +1,7 @@
 import { useState } from "react"
-import Inputs from "../components/Inputs"
-import Buttons from "../components/Buttons"
-import Result from "../components/Result"
+import Inputs from "./components/Inputs"
+import Buttons from "./components/Buttons"
+import Result from "./components/Result"
 
 function App() {
 

@@ -7,11 +7,12 @@ function Buttons({ operation, setOperation }) {
       {operations.map((op) => (
         <button
           key={op}
-          className={`btn m-2 ${
-            operation === op 
-              ? "btn-success" 
-              : "btn-outline-success"
-          }`}
+          type="button"
+          className={
+            operation === op
+              ? "btn btn-success m-2 shadow fw-bold"
+              : "btn btn-outline-success m-2"
+          }
           onClick={() => setOperation(op)}
         >
           {op}
